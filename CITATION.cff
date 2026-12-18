@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use Sparring or the Anchor protocol, please cite the paper."
+title: "Sparring: the Anchor grounding protocol as a Claude skill"
+authors:
+  - family-names: "Bin Hethlain"
+    given-names: "Khalid S."
+    email: "khethlain@outlook.com"
+version: 1.0.0
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "The Anchor: A Grounding Protocol for Human–AI Collaboration — A Field Report"
+  authors:
+    - family-names: "Bin Hethlain"
+      given-names: "Khalid S."
+  year: 2026
+  notes: "Working Paper v10. arXiv identifier to be added after submission."
