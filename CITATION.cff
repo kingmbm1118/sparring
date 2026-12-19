@@ -4,10 +4,11 @@ title: "Sparring: the Anchor grounding protocol as a Claude skill"
 authors:
   - family-names: "Bin Hethlain"
     given-names: "Khalid S."
+    affiliation: "Independent Researcher"
     email: "khethlain@outlook.com"
-  - family-names: "Boghdady"
-    given-names: "Mahmoud"
-    affiliation: "Independent researcher"
+  - family-names: "Abdelwahab"
+    given-names: "Mahmoud B. M."
+    affiliation: "Independent Researcher"
     email: "mahmoud.boghdady@gmail.com"
 version: 1.0.0
 license: CC-BY-4.0
@@ -18,7 +19,7 @@ preferred-citation:
   authors:
     - family-names: "Bin Hethlain"
       given-names: "Khalid S."
-    - family-names: "Boghdady"
-      given-names: "Mahmoud"
+    - family-names: "Abdelwahab"
+      given-names: "Mahmoud B. M."
   year: 2026
   notes: "Working Paper v10. arXiv identifier to be added after submission."
