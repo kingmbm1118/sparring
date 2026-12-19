@@ -5,5 +5,5 @@ Turns Claude into an honest sparring partner that runs the Anchor grounding prot
 ## Install
 
 ```
-/plugin install sparring --marketplace <owner>/sparring
+/plugin install sparring --marketplace kingmbm1118/sparring
 ```

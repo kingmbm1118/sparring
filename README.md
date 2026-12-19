@@ -18,7 +18,7 @@ The protocol is **bilateral**. Claude checks itself from the inside, and you tri
 ### Claude Code (plugin marketplace)
 
 ```
-/plugin marketplace add <your-github-user>/sparring
+/plugin marketplace add kingmbm1118/sparring
 /plugin install sparring@sparring
 ```
 
@@ -75,7 +75,7 @@ The Anchor comes from a **field report**: one author working with Claude models 
 
 ## Paper and citation
 
-Khalid S. Bin Hethlain. *The Anchor: A Grounding Protocol for Human–AI Collaboration — A Field Report.* Working Paper v10, 2026. (arXiv link to follow.)
+Khalid S. Bin Hethlain. *The Anchor: A Grounding Protocol for Human–AI Collaboration — A Field Report.* Working Paper v10, 2026. (arXiv link to follow.) Repository: https://github.com/kingmbm1118/sparring
 
 See [`CITATION.cff`](CITATION.cff).
 
