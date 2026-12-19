@@ -19,7 +19,7 @@ The protocol is **bilateral**. Claude checks itself from the inside, and you tri
 
 ```
 /plugin marketplace add kingmbm1118/sparring
-/plugin install sparring@sparring
+/plugin install anchor-sparring@sparring
 ```
 
 ### Claude.ai / Claude desktop
@@ -28,7 +28,7 @@ Download `sparring.skill` from the [Releases](../../releases) page. Then upload 
 
 ### Manual
 
-Copy `plugins/sparring/skills/sparring/` into `~/.claude/skills/sparring/` for a personal install, or into `.claude/skills/sparring/` inside a project.
+Copy `plugins/anchor-sparring/skills/sparring/` into `~/.claude/skills/sparring/` for a personal install, or into `.claude/skills/sparring/` inside a project.
 
 ## Use
 
@@ -55,13 +55,13 @@ The skill triggers on its own when you ask Claude to spar, push back, stress-tes
 | Stale session | "Reground." |
 | Something's off | "Pause. Check yourself." |
 
-The full Human Guide is in [`references/human-guide.md`](plugins/sparring/skills/sparring/references/human-guide.md), and the complete Anchor v8 prompt is in [`references/anchor-v8.md`](plugins/sparring/skills/sparring/references/anchor-v8.md).
+The full Human Guide is in [`references/human-guide.md`](plugins/anchor-sparring/skills/sparring/references/human-guide.md), and the complete Anchor v8 prompt is in [`references/anchor-v8.md`](plugins/anchor-sparring/skills/sparring/references/anchor-v8.md).
 
 ## Repository layout
 
 ```
 .claude-plugin/marketplace.json        Claude Code marketplace manifest
-plugins/sparring/
+plugins/anchor-sparring/
   .claude-plugin/plugin.json           plugin manifest
   skills/sparring/
     SKILL.md                           the skill

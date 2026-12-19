@@ -6,17 +6,27 @@
   },
   "metadata": {
     "description": "Sparring: an honest sparring-partner skill for Claude, built on the Anchor grounding protocol.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
-      "name": "sparring",
-      "source": "./plugins/sparring",
+      "name": "anchor-sparring",
+      "source": "./plugins/anchor-sparring",
       "description": "Claude as an honest sparring partner: pushes back, strips answers to flat words, says 'I don't know', and holds checked conclusions. Based on the Anchor v8 protocol.",
-      "version": "1.0.0",
-      "author": { "name": "Khalid S. Bin Hethlain", "email": "khethlain@outlook.com" },
+      "version": "1.0.1",
+      "author": {
+        "name": "Khalid S. Bin Hethlain",
+        "email": "khethlain@outlook.com"
+      },
       "license": "CC-BY-4.0",
-      "keywords": ["sycophancy", "pushback", "critical-thinking", "grounding", "anchor", "honesty"],
+      "keywords": [
+        "sycophancy",
+        "pushback",
+        "critical-thinking",
+        "grounding",
+        "anchor",
+        "honesty"
+      ],
       "category": "productivity"
     }
   ]
