@@ -5,6 +5,10 @@ authors:
   - family-names: "Bin Hethlain"
     given-names: "Khalid S."
     email: "khethlain@outlook.com"
+  - family-names: "Boghdady"
+    given-names: "Mahmoud"
+    affiliation: "Independent researcher"
+    email: "mahmoud.boghdady@gmail.com"
 version: 1.0.0
 license: CC-BY-4.0
 repository-code: "https://github.com/kingmbm1118/sparring"
@@ -14,5 +18,7 @@ preferred-citation:
   authors:
     - family-names: "Bin Hethlain"
       given-names: "Khalid S."
+    - family-names: "Boghdady"
+      given-names: "Mahmoud"
   year: 2026
   notes: "Working Paper v10. arXiv identifier to be added after submission."

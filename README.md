@@ -75,7 +75,7 @@ The Anchor comes from a **field report**: one author working with Claude models 
 
 ## Paper and citation
 
-Khalid S. Bin Hethlain. *The Anchor: A Grounding Protocol for Human–AI Collaboration — A Field Report.* Working Paper v10, 2026. (arXiv link to follow.) Repository: https://github.com/kingmbm1118/sparring
+Khalid S. Bin Hethlain and Mahmoud Boghdady. *The Anchor: A Grounding Protocol for Human–AI Collaboration — A Field Report.* Working Paper v10, 2026. (arXiv link to follow.) Repository: https://github.com/kingmbm1118/sparring
 
 See [`CITATION.cff`](CITATION.cff).
 
